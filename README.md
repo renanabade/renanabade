@@ -14,7 +14,7 @@ helping people solve problems. <br>
 some of the repos here are in portuguese. <br>
 [renanabade.com](https://renanabade.com)
 
-Java · Spring Boot · .NET · Rust · SQL
+Java · Spring Boot · .NET · JS/TS · Rust · C · SQL
 
 **featured**
 - [eutimea](https://github.com/renanabade/eutimea) ([eutimea.com](https://eutimea.com)) - offline-first routine and habits app for web, Android and iOS (React, TypeScript, Hono, Cloudflare Workers)
