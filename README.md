@@ -17,6 +17,7 @@ some of the repos here are in portuguese. <br>
 Java · Spring Boot · .NET · SQL
 
 **featured**
-- [darksouls-challenge](https://github.com/renanabade/darksouls-challenge) - challenge manuals verified against a game model (Java 21, Spring Boot, Angular)
-- [control-center](https://github.com/renanabade/control-center) - Windows tray hub for Tuya lights, displays, scenes, and optional REST API (C#, WinUI 3, ASP.NET Core)
-- [eutimea](https://eutimea.com) - routine/habits app, private repos. web, android and ios available
+- [eutimea](https://github.com/renanabade/eutimea) ([eutimea.com](https://eutimea.com)) - offline-first routine and habits app for web, Android and iOS (React, TypeScript, Hono, Cloudflare Workers)
+- [themuseum](https://github.com/renanabade/themuseum) ([themuseum.dev](https://themuseum.dev)) - an interactive museum of computing in the browser, from an abacus to a tiny Transformer (JavaScript, Three.js)
+- [control-center](https://github.com/renanabade/control-center) - Windows tray hub for local Tuya lights, displays, Roku TV, DualSense, scenes, and optional REST/WebSocket API with Alexa support (C#, .NET 10, WinUI 3, ASP.NET Core)
+- [darksouls-challenge](https://github.com/renanabade/darksouls-challenge) - challenge manuals verified against a game model, with rankings and live runs via a C# game reader (Java 21, Spring Boot 4, PostgreSQL, Angular, C#)
