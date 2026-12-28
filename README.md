@@ -11,7 +11,6 @@
 ### hello 👋
 
 helping people solve problems. <br>
-some of the repos here are in portuguese. <br>
 [renanabade.com](https://renanabade.com)
 
 Java · Spring Boot · .NET · JS/TS · Rust · C · SQL
